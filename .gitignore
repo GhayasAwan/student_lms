@@ -1,0 +1,18 @@
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Composer
+/vendor/
+
+# Node.js (future use)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
